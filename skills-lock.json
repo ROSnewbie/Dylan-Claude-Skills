@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "storyboard": {
+      "source": "deanpeters/product-manager-skills",
+      "sourceType": "github",
+      "skillPath": "skills/storyboard/SKILL.md",
+      "computedHash": "d16653df9489b07bd0d1e631bebc822b73952f9b33f24d6d86bb70925c3f3bbf"
+    }
+  }
+}
